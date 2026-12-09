@@ -1,0 +1,5 @@
+rsid	gene	assembly	chromosome	position	transcript_terms	source	external_genetics	functional_evidence
+rs7903146	TCF7L2	GRCh38	10	112998590	intron_variant	https://rest.ensembl.org/vep/human/id/rs7903146?content-type=application/json	https://doi.org/10.1038/ng1732	https://doi.org/10.1038/ng.530
+rs13266634	SLC30A8	GRCh38	8	117172544	missense_variant|synonymous_variant	https://rest.ensembl.org/vep/human/id/rs13266634?content-type=application/json	https://doi.org/10.1038/nature05616	https://pubmed.ncbi.nlm.nih.gov/38661000/
+rs5219	KCNJ11	GRCh38	11	17388025	5_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|stop_gained|upstream_gene_variant	https://rest.ensembl.org/vep/human/id/rs5219?content-type=application/json	https://doi.org/10.2337/diabetes.52.2.568	https://pubmed.ncbi.nlm.nih.gov/22209866/
+rs757110	ABCC8	GRCh38	11	17396930	3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant	https://rest.ensembl.org/vep/human/id/rs757110?content-type=application/json	https://pubmed.ncbi.nlm.nih.gov/17259403/	https://pubmed.ncbi.nlm.nih.gov/22187380/

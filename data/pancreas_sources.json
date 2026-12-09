@@ -1,0 +1,22 @@
+{
+  "seg.tsv": {
+    "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/061/E-MTAB-5061/Files/pancreas_refseq_rpkms_counts_3514sc.txt",
+    "sha256": "e51b72df9bbb4a5a6aed46ffb3345783dbce5b03d4718ca35b3ac45ce54e38c3",
+    "bytes": 722957491
+  },
+  "seg-sdrf.tsv": {
+    "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/061/E-MTAB-5061/Files/E-MTAB-5061.sdrf.txt",
+    "sha256": "65161475631723b384fcacdb2bbcdfbcfcb93fcdfe25c58fa23f474e95e5572b",
+    "bytes": 2665069
+  },
+  "xin-metadata.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81608/matrix/GSE81608_series_matrix.txt.gz",
+    "sha256": "d7cc1f4c1527f1ebe8aafb9bd5f640f0b844276d4c0390968c0756568dbe397a",
+    "bytes": 44214
+  },
+  "xin-rpkm.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE81nnn/GSE81608/suppl/GSE81608_human_islets_rpkm.txt.gz",
+    "sha256": "2f7a64a5a6fa6f44e6b6b4bef122608b3c2e6fc163b3b3b36487bf88204f2025",
+    "bytes": 37222002
+  }
+}

@@ -1,0 +1,9 @@
+gene	cohort	top_shared_type	mean_donor_log1p	shared_top_type	coursework_tdt_support
+TCF7L2	Segerstolpe	beta	0.21511412	True	True
+TCF7L2	Xin	beta	0.2278756	True	True
+ABCC8	Segerstolpe	beta	2.7736068	True	False
+ABCC8	Xin	beta	1.06999	True	False
+KCNJ11	Segerstolpe	beta	0.40905157	True	False
+KCNJ11	Xin	beta	0.078928605	True	False
+SLC30A8	Segerstolpe	beta	2.4541106	True	False
+SLC30A8	Xin	beta	1.690606	True	False

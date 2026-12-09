@@ -1,0 +1,51 @@
+{
+  "Segerstolpe": {
+    "source_dimensions": [
+      3514,
+      26271
+    ],
+    "retained": [
+      2127,
+      22563
+    ],
+    "donors": {
+      "control": 6,
+      "T2D": 4
+    },
+    "cell_types": {
+      "alpha": 886,
+      "ductal": 386,
+      "beta": 270,
+      "gamma": 197,
+      "acinar": 185,
+      "delta": 114,
+      "stellate": 54,
+      "endothelial": 16,
+      "epsilon": 7,
+      "mast": 7,
+      "MHC class II": 5
+    },
+    "pseudobulks": 90
+  },
+  "Xin": {
+    "source_dimensions": [
+      1600,
+      39851
+    ],
+    "retained": [
+      1174,
+      30877
+    ],
+    "donors": {
+      "control": 9,
+      "T2D": 3
+    },
+    "cell_types": {
+      "alpha": 722,
+      "beta": 381,
+      "gamma": 38,
+      "delta": 33
+    },
+    "pseudobulks": 45
+  }
+}

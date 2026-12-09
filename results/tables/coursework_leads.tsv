@@ -1,0 +1,6 @@
+rsid	allelic_p	chromosome	grch38_position	most_severe_consequence	transcript_annotations	source
+rs7903146	5.918e-06	10	112998590	intron_variant	TCF7L2: intron_variant	https://rest.ensembl.org/vep/human/id/rs7903146?content-type=application/json
+rs10810856	7.723e-06	9	17834344	intergenic_variant		https://rest.ensembl.org/vep/human/id/rs10810856?content-type=application/json
+rs4675607	8.05e-06	2	206398145	downstream_gene_variant	ZDBF2: downstream_gene_variant	https://rest.ensembl.org/vep/human/id/rs4675607?content-type=application/json
+rs1375352	8.485e-06	2	206327655	intron_variant	ZDBF2: NMD_transcript_variant,intron_variant	https://rest.ensembl.org/vep/human/id/rs1375352?content-type=application/json
+rs4673349	8.485e-06	2	206288787	intron_variant	ZDBF2: NMD_transcript_variant,intron_variant	https://rest.ensembl.org/vep/human/id/rs4673349?content-type=application/json
