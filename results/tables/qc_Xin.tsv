@@ -1,5 +1,5 @@
 cell_type	n_cells	n_donors	median_detected	median_mito_fraction
-alpha	722	12	5423.5	0.0
-beta	381	12	5345.0	0.0
-delta	33	10	5259.0	0.0
-gamma	38	11	5675.5	0.0
+alpha	722	12	5423.5	
+beta	381	12	5345.0	
+delta	33	10	5259.0	
+gamma	38	11	5675.5	

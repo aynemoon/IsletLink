@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this project and the original datasets and methods."
+title: "IsletLink: Linking Genetic Susceptibility to Cell-Type-Specific Transcriptional Programs in Type 2 Diabetes"
+authors:
+  - family-names: Neghabi
+    given-names: Aysan
+version: 0.1.0
+repository-code: "https://github.com/aynemoon/IsletLink"
+date-released: 2026-12-09
+license: MIT

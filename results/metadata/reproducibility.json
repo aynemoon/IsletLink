@@ -1,0 +1,22 @@
+{
+  "scientific_tables_sha256": {
+    "benchmark.tsv": "6bb4eb31ec892992310f94c8b9e29f70f5de8a01d2f18ba65b4b3897f11915ca",
+    "candidate_pathways.tsv": "d70417a77c15cd8c149279378e33a0c9c8e8cdab78a57641e4502d8257f86ad1",
+    "contrasts_Segerstolpe.tsv": "b165b178b045e6937f5128b3a339855e521e454f5075139d09177a6335322ecd",
+    "contrasts_Xin.tsv": "9304321fe3181bdbd80b53724c7d68580bd8e6fb4317b0d8c1c12666d86216d9",
+    "expression_Segerstolpe.tsv": "7de87bad588b490bf543664e8ca4a3a79bdfb79061e1410bc3020b090c99500a",
+    "expression_Xin.tsv": "0c73b99e408d95323261745ca877f920b1303419b7c1a937c972cdb518185a4d",
+    "pathways.tsv": "7e575040b1bb0fe9103c5c1bc9e9bda60936ef2746e6b39b5b4f5a79050218aa",
+    "qc_Segerstolpe.tsv": "89c43b18cd466085da006fc56fc3b365cbaf68bb35fc699ef4f413fbdc15f2d8",
+    "qc_Xin.tsv": "36cd93e96cbc8eaa6cdb91df9b724c57601decd2e600608a6a67694e7ec950b3",
+    "scores_Segerstolpe.tsv": "53177303cd756d69ab3634e1b1ee95478881348415cf825126948d503084f8c1",
+    "scores_Xin.tsv": "e4bf7ce72de1ffe98446ac7ad948614ac0c5185ca48724c9d14c567cb2647516",
+    "seismic_Segerstolpe.tsv": "cd98614b944d35d8fb00c94c6391a987581565afde115899e92a0f971924d64d",
+    "seismic_Xin.tsv": "c4ff23be3be825a63705e05607be9df9ebc7b9cc3b31b65d8ef21530f9b29259",
+    "universe_Segerstolpe.tsv": "3a0e6fcbe02918328a36533ee83e8d96777491d090c04a5ba118cc62bfb3980b",
+    "universe_Xin.tsv": "86af96f8dc08d26c34cbe0ab90e709a2a02d861bae0ce87b6bc4a4d880166670"
+  },
+  "plink_private_output_pairs_identical": 7,
+  "genotype_metrics_equal_except_timings": true,
+  "unmodified_vs_chunked_seismic_Xin_byte_identical": true
+}

@@ -1,0 +1,651 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="q" attr.type="float"/>
+<key id="d6" for="edge" attr.name="q" attr.type="double"/>
+<key id="d5" for="edge" attr.name="p" attr.type="double"/>
+<key id="d4" for="edge" attr.name="source" attr.type="string"/>
+<key id="d3" for="edge" attr.name="detail" attr.type="string"/>
+<key id="d2" for="edge" attr.name="category" attr.type="string"/>
+<key id="d1" for="node" attr.name="kind" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="gene:TCF7L2">
+  <data key="d0">TCF7L2</data>
+  <data key="d1">gene</data>
+</node>
+<node id="variant:rs7903146">
+  <data key="d0">rs7903146</data>
+  <data key="d1">variant</data>
+</node>
+<node id="study:Published T2D genetics">
+  <data key="d0">Published T2D genetics</data>
+  <data key="d1">study</data>
+</node>
+<node id="study:Coursework case–control">
+  <data key="d0">Coursework case–control</data>
+  <data key="d1">study</data>
+</node>
+<node id="study:Coursework families">
+  <data key="d0">Coursework families</data>
+  <data key="d1">study</data>
+</node>
+<node id="pathway:repression of wnt target genes">
+  <data key="d0">repression of wnt target genes</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="pathway:formation of definitive endoderm">
+  <data key="d0">formation of definitive endoderm</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="gene:SLC30A8">
+  <data key="d0">SLC30A8</data>
+  <data key="d1">gene</data>
+</node>
+<node id="variant:rs13266634">
+  <data key="d0">rs13266634</data>
+  <data key="d1">variant</data>
+</node>
+<node id="pathway:zinc transporters">
+  <data key="d0">zinc transporters</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="pathway:insulin processing">
+  <data key="d0">insulin processing</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="gene:KCNJ11">
+  <data key="d0">KCNJ11</data>
+  <data key="d1">gene</data>
+</node>
+<node id="variant:rs5219">
+  <data key="d0">rs5219</data>
+  <data key="d1">variant</data>
+</node>
+<node id="pathway:inwardly rectifying k channels">
+  <data key="d0">inwardly rectifying k channels</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="pathway:ion homeostasis">
+  <data key="d0">ion homeostasis</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="gene:ABCC8">
+  <data key="d0">ABCC8</data>
+  <data key="d1">gene</data>
+</node>
+<node id="variant:rs757110">
+  <data key="d0">rs757110</data>
+  <data key="d1">variant</data>
+</node>
+<node id="pathway:abc transporter disorders">
+  <data key="d0">abc transporter disorders</data>
+  <data key="d1">pathway</data>
+</node>
+<node id="cell type:MHC class II">
+  <data key="d0">MHC class II</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:acinar">
+  <data key="d0">acinar</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:alpha">
+  <data key="d0">alpha</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:beta">
+  <data key="d0">beta</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:delta">
+  <data key="d0">delta</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:ductal">
+  <data key="d0">ductal</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:endothelial">
+  <data key="d0">endothelial</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:epsilon">
+  <data key="d0">epsilon</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:gamma">
+  <data key="d0">gamma</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:mast">
+  <data key="d0">mast</data>
+  <data key="d1">cell type</data>
+</node>
+<node id="cell type:stellate">
+  <data key="d0">stellate</data>
+  <data key="d1">cell type</data>
+</node>
+<edge source="gene:TCF7L2" target="pathway:repression of wnt target genes" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_REPRESSION_OF_WNT_TARGET_GENES</data>
+</edge>
+<edge source="gene:TCF7L2" target="pathway:formation of definitive endoderm" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_FORMATION_OF_DEFINITIVE_ENDODERM</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:MHC class II" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.242 log1p units. Detection 37.5% across 4 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:acinar" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.308 log1p units. Detection 79.1% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:alpha" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.173 log1p units. Detection 51.7% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:alpha" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.333 log2 units. Permutation p=0.467, BH q=0.847.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.4666666666666667</data>
+  <data key="d6">0.8465608465608465</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:alpha" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.118 log1p units. Detection 41.2% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:beta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.215 log1p units. Detection 53.0% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:beta" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.404 log2 units. Permutation p=0.362, BH q=0.847.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.3619047619047619</data>
+  <data key="d6">0.8465608465608465</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:beta" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.228 log1p units. Detection 55.2% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:delta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.198 log1p units. Detection 60.3% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:delta" id="1">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.188 log1p units. Detection 52.9% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:ductal" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.411 log1p units. Detection 77.8% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:ductal" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control -0.179 log2 units. Permutation p=0.4, BH q=0.847.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.4</data>
+  <data key="d6">0.8465608465608465</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:endothelial" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.157 log1p units. Detection 43.8% across 8 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:epsilon" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.275 log1p units. Detection 66.7% across 5 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:gamma" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.158 log1p units. Detection 43.3% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:gamma" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 1.402 log2 units. Permutation p=0.2, BH q=0.686.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.2</data>
+  <data key="d6">0.6857142857142857</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:gamma" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.166 log1p units. Detection 37.1% across 11 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:mast" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.005 log1p units. Detection 25.0% across 3 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:TCF7L2" target="cell type:stellate" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.305 log1p units. Detection 61.2% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="variant:rs7903146" target="gene:TCF7L2" id="0">
+  <data key="d2">Reference annotation</data>
+  <data key="d3">GRCh38 10:112,998,590. Transcript consequences: intron_variant</data>
+  <data key="d4">https://rest.ensembl.org/vep/human/id/rs7903146?content-type=application/json</data>
+</edge>
+<edge source="variant:rs7903146" target="gene:TCF7L2" id="1">
+  <data key="d2">Functional literature</data>
+  <data key="d3">Locus-specific functional study. Follow the source for model system and assay.</data>
+  <data key="d4">https://doi.org/10.1038/ng.530</data>
+</edge>
+<edge source="study:Published T2D genetics" target="variant:rs7903146" id="0">
+  <data key="d2">External genetics</data>
+  <data key="d3">Published locus association. Linked KCNJ11 and ABCC8 signals can share a haplotype.</data>
+  <data key="d4">https://doi.org/10.1038/ng1732</data>
+</edge>
+<edge source="study:Published T2D genetics" target="variant:rs13266634" id="0">
+  <data key="d2">External genetics</data>
+  <data key="d3">Published locus association. Linked KCNJ11 and ABCC8 signals can share a haplotype.</data>
+  <data key="d4">https://doi.org/10.1038/nature05616</data>
+</edge>
+<edge source="study:Published T2D genetics" target="variant:rs5219" id="0">
+  <data key="d2">External genetics</data>
+  <data key="d3">Published locus association. Linked KCNJ11 and ABCC8 signals can share a haplotype.</data>
+  <data key="d4">https://doi.org/10.2337/diabetes.52.2.568</data>
+</edge>
+<edge source="study:Published T2D genetics" target="variant:rs757110" id="0">
+  <data key="d2">External genetics</data>
+  <data key="d3">Published locus association. Linked KCNJ11 and ABCC8 signals can share a haplotype.</data>
+  <data key="d4">https://pubmed.ncbi.nlm.nih.gov/17259403/</data>
+</edge>
+<edge source="study:Coursework case–control" target="variant:rs7903146" id="0">
+  <data key="d2">Coursework association</data>
+  <data key="d3">PC1-adjusted OR 0.01915, p=4.337e-06. Numeric A1. No case–control scan hit passed BH.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/coursework_tests.csv</data>
+  <data key="d5">4.337e-06</data>
+</edge>
+<edge source="study:Coursework families" target="variant:rs7903146" id="0">
+  <data key="d2">Transmission test</data>
+  <data key="d3">OR 0.5556, p=5.006e-08, T/U 130/234.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/coursework_tdt.csv</data>
+  <data key="d5">5.006e-08</data>
+  <data key="d7">3.0035999999999997e-07</data>
+</edge>
+<edge source="gene:SLC30A8" target="pathway:zinc transporters" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_ZINC_TRANSPORTERS</data>
+</edge>
+<edge source="gene:SLC30A8" target="pathway:insulin processing" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_INSULIN_PROCESSING</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:MHC class II" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.021 log1p units. Detection 75.0% across 4 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:acinar" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.022 log1p units. Detection 35.0% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:alpha" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 1.988 log1p units. Detection 97.0% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:alpha" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.913 log2 units. Permutation p=0.0857, BH q=0.686.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.0857142857142857</data>
+  <data key="d6">0.6857142857142857</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:alpha" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 1.193 log1p units. Detection 96.8% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:beta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 2.454 log1p units. Detection 98.5% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:beta" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 1.059 log2 units. Permutation p=0.0619, BH q=0.686.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.0619047619047619</data>
+  <data key="d6">0.6857142857142857</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:beta" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 1.691 log1p units. Detection 98.7% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:delta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 1.357 log1p units. Detection 95.6% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:delta" id="1">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.698 log1p units. Detection 96.2% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:ductal" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.034 log1p units. Detection 40.1% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:ductal" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control -1.640 log2 units. Permutation p=0.657, BH q=0.876.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.6571428571428571</data>
+  <data key="d6">0.8761904761904762</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:endothelial" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.012 log1p units. Detection 20.3% across 8 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:epsilon" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.245 log1p units. Detection 33.3% across 5 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:gamma" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.880 log1p units. Detection 84.2% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:gamma" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.935 log2 units. Permutation p=0.6, BH q=0.876.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.6</data>
+  <data key="d6">0.8761904761904762</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:gamma" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.769 log1p units. Detection 88.7% across 11 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:mast" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.022 log1p units. Detection 25.0% across 3 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:SLC30A8" target="cell type:stellate" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.056 log1p units. Detection 35.4% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="variant:rs13266634" target="gene:SLC30A8" id="0">
+  <data key="d2">Reference annotation</data>
+  <data key="d3">GRCh38 8:117,172,544. Transcript consequences: missense_variant|synonymous_variant</data>
+  <data key="d4">https://rest.ensembl.org/vep/human/id/rs13266634?content-type=application/json</data>
+</edge>
+<edge source="variant:rs13266634" target="gene:SLC30A8" id="1">
+  <data key="d2">Functional literature</data>
+  <data key="d3">Locus-specific functional study. Follow the source for model system and assay.</data>
+  <data key="d4">https://pubmed.ncbi.nlm.nih.gov/38661000/</data>
+</edge>
+<edge source="gene:KCNJ11" target="pathway:inwardly rectifying k channels" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_INWARDLY_RECTIFYING_K_CHANNELS</data>
+</edge>
+<edge source="gene:KCNJ11" target="pathway:ion homeostasis" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_ION_HOMEOSTASIS</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:MHC class II" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.000 log1p units. Detection 0.0% across 4 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:acinar" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.037 log1p units. Detection 16.8% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:alpha" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.266 log1p units. Detection 56.8% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:alpha" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control -0.030 log2 units. Permutation p=0.938, BH q=0.967.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.938095238095238</data>
+  <data key="d6">0.9666666666666668</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:alpha" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.046 log1p units. Detection 38.4% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:beta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.409 log1p units. Detection 60.5% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:beta" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.803 log2 units. Permutation p=0.476, BH q=0.847.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.4761904761904761</data>
+  <data key="d6">0.8465608465608465</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:beta" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.079 log1p units. Detection 50.2% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:delta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.315 log1p units. Detection 63.1% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:delta" id="1">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.066 log1p units. Detection 45.8% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:ductal" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.023 log1p units. Detection 9.7% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:ductal" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.398 log2 units. Permutation p=0.771, BH q=0.949.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.7714285714285715</data>
+  <data key="d6">0.9494505494505496</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:endothelial" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.000 log1p units. Detection 0.0% across 8 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:epsilon" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.069 log1p units. Detection 60.0% across 5 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:gamma" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.305 log1p units. Detection 56.0% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:gamma" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.437 log2 units. Permutation p=0.9, BH q=0.967.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.9</data>
+  <data key="d6">0.9666666666666668</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:gamma" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.026 log1p units. Detection 52.3% across 11 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:mast" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.000 log1p units. Detection 0.0% across 3 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:KCNJ11" target="cell type:stellate" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.018 log1p units. Detection 4.2% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="variant:rs5219" target="gene:KCNJ11" id="0">
+  <data key="d2">Reference annotation</data>
+  <data key="d3">GRCh38 11:17,388,025. Transcript consequences: 5_prime_UTR_variant|NMD_transcript_variant|intron_variant|missense_variant|stop_gained|upstream_gene_variant</data>
+  <data key="d4">https://rest.ensembl.org/vep/human/id/rs5219?content-type=application/json</data>
+</edge>
+<edge source="variant:rs5219" target="gene:KCNJ11" id="1">
+  <data key="d2">Functional literature</data>
+  <data key="d3">Locus-specific functional study. Follow the source for model system and assay.</data>
+  <data key="d4">https://pubmed.ncbi.nlm.nih.gov/22209866/</data>
+</edge>
+<edge source="gene:ABCC8" target="pathway:inwardly rectifying k channels" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_INWARDLY_RECTIFYING_K_CHANNELS</data>
+</edge>
+<edge source="gene:ABCC8" target="pathway:abc transporter disorders" id="0">
+  <data key="d2">Pathway membership</data>
+  <data key="d3">Member of a curated pathway. Up to two smallest tested pathways displayed per gene.</data>
+  <data key="d4">https://www.gsea-msigdb.org/gsea/msigdb/human/geneset/REACTOME_ABC_TRANSPORTER_DISORDERS</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:MHC class II" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.002 log1p units. Detection 12.5% across 4 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:acinar" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.022 log1p units. Detection 39.4% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:alpha" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 1.603 log1p units. Detection 94.8% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:alpha" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.044 log2 units. Permutation p=0.967, BH q=0.967.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.9666666666666668</data>
+  <data key="d6">0.9666666666666668</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:alpha" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.274 log1p units. Detection 88.5% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:beta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 2.774 log1p units. Detection 99.7% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:beta" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.646 log2 units. Permutation p=0.214, BH q=0.686.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.2142857142857142</data>
+  <data key="d6">0.6857142857142857</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:beta" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 1.070 log1p units. Detection 99.9% across 12 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:delta" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 1.802 log1p units. Detection 96.7% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:delta" id="1">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.635 log1p units. Detection 96.2% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:ductal" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.038 log1p units. Detection 39.2% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:ductal" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control -1.481 log2 units. Permutation p=0.629, BH q=0.876.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.6285714285714286</data>
+  <data key="d6">0.8761904761904762</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:endothelial" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.009 log1p units. Detection 28.1% across 8 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:epsilon" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.532 log1p units. Detection 93.3% across 5 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:gamma" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 2.200 log1p units. Detection 100.0% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:gamma" id="1">
+  <data key="d2">Disease contrast · Segerstolpe</data>
+  <data key="d3">T2D minus control 0.572 log2 units. Permutation p=0.2, BH q=0.686.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/contrasts_Segerstolpe.tsv</data>
+  <data key="d5">0.2</data>
+  <data key="d6">0.6857142857142857</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:gamma" id="2">
+  <data key="d2">Expression · Xin</data>
+  <data key="d3">Mean of donor means 0.597 log1p units. Detection 93.6% across 11 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Xin.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:mast" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.010 log1p units. Detection 8.3% across 3 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="gene:ABCC8" target="cell type:stellate" id="0">
+  <data key="d2">Expression · Segerstolpe</data>
+  <data key="d3">Mean of donor means 0.087 log1p units. Detection 45.6% across 10 donors.</data>
+  <data key="d4">https://github.com/aynemoon/IsletLink/blob/main/results/tables/expression_Segerstolpe.tsv</data>
+</edge>
+<edge source="variant:rs757110" target="gene:ABCC8" id="0">
+  <data key="d2">Reference annotation</data>
+  <data key="d3">GRCh38 11:17,396,930. Transcript consequences: 3_prime_UTR_variant|NMD_transcript_variant|downstream_gene_variant|intron_variant|missense_variant|non_coding_transcript_exon_variant|upstream_gene_variant</data>
+  <data key="d4">https://rest.ensembl.org/vep/human/id/rs757110?content-type=application/json</data>
+</edge>
+<edge source="variant:rs757110" target="gene:ABCC8" id="1">
+  <data key="d2">Functional literature</data>
+  <data key="d3">Locus-specific functional study. Follow the source for model system and assay.</data>
+  <data key="d4">https://pubmed.ncbi.nlm.nih.gov/22187380/</data>
+</edge>
+</graph></graphml>

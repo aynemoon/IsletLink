@@ -1,0 +1,30 @@
+id	label	kind
+gene:TCF7L2	TCF7L2	gene
+variant:rs7903146	rs7903146	variant
+study:Published T2D genetics	Published T2D genetics	study
+study:Coursework case–control	Coursework case–control	study
+study:Coursework families	Coursework families	study
+pathway:repression of wnt target genes	repression of wnt target genes	pathway
+pathway:formation of definitive endoderm	formation of definitive endoderm	pathway
+gene:SLC30A8	SLC30A8	gene
+variant:rs13266634	rs13266634	variant
+pathway:zinc transporters	zinc transporters	pathway
+pathway:insulin processing	insulin processing	pathway
+gene:KCNJ11	KCNJ11	gene
+variant:rs5219	rs5219	variant
+pathway:inwardly rectifying k channels	inwardly rectifying k channels	pathway
+pathway:ion homeostasis	ion homeostasis	pathway
+gene:ABCC8	ABCC8	gene
+variant:rs757110	rs757110	variant
+pathway:abc transporter disorders	abc transporter disorders	pathway
+cell type:MHC class II	MHC class II	cell type
+cell type:acinar	acinar	cell type
+cell type:alpha	alpha	cell type
+cell type:beta	beta	cell type
+cell type:delta	delta	cell type
+cell type:ductal	ductal	cell type
+cell type:endothelial	endothelial	cell type
+cell type:epsilon	epsilon	cell type
+cell type:gamma	gamma	cell type
+cell type:mast	mast	cell type
+cell type:stellate	stellate	cell type

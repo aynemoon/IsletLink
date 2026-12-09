@@ -16,3 +16,5 @@ data/*
 *.zarr/
 *.log
 .cache/
+!data/xin_entrez_symbols.tsv
+!data/pancreas_sources.json

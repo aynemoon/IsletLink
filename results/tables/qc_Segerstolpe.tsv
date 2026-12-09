@@ -1,12 +1,12 @@
 cell_type	n_cells	n_donors	median_detected	median_mito_fraction
-MHC class II	5	4	5845.0	0.0
-acinar	185	10	8027.0	0.0
-alpha	886	10	6164.0	0.0
-beta	270	10	6110.0	0.0
-delta	114	10	5870.0	0.0
-ductal	386	10	7685.5	0.0
-endothelial	16	8	3835.0	0.0
-epsilon	7	5	4501.0	0.0
-gamma	197	10	5782.0	0.0
-mast	7	3	2795.0	0.0
-stellate	54	10	7305.0	0.0
+MHC class II	5	4	5845.0	
+acinar	185	10	8027.0	
+alpha	886	10	6164.0	
+beta	270	10	6110.0	
+delta	114	10	5870.0	
+ductal	386	10	7685.5	
+endothelial	16	8	3835.0	
+epsilon	7	5	4501.0	
+gamma	197	10	5782.0	
+mast	7	3	2795.0	
+stellate	54	10	7305.0	
