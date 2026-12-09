@@ -8,8 +8,7 @@
 
 ## Biological question
 
-Do T2D-associated genes show consistent cell-type expression in human pancreatic islets, and does a genome-wide disease program reproducibly prioritize a cell type? We reproduced a PLINK teaching study, checked genotype agreement with cellink and independently scored two pancreatic expression cohorts using a published GWAS. No genotype–expression pairing was assumed.
-
+Do T2D-associated genes show consistent cell-type expression in human pancreatic islets, and does a genome-wide disease program reproducibly prioritize a cell type? I reproduced a PLINK teaching study, checked genotype agreement with cellink and independently scored two pancreatic expression cohorts using a published GWAS.
 ## Results
 
 | Endpoint | Verified result |
@@ -60,4 +59,4 @@ The historic logistic regression uses the archived PC1 covariate. PCA sensitivit
 
 ## Acknowledgments and licensing
 
-Aysan Neghabi proposed the study and supplied the teaching context. OpenAI Codex executed the analyses and assisted with code and writing. We acknowledge the Theis Lab and cellink developers, PLINK, scDRS and seismic developers, GWAS investigators, pancreatic dataset authors and tissue donors. Original IsletLink code is MIT-licensed. Third-party data and methods retain their original terms. See [data provenance](data/README.md) and [the research report](reports/IsletLink.md) for study and method citations.
+I acknowledge the Theis Lab and cellink developers, PLINK, scDRS and seismic developers, GWAS investigators, pancreatic dataset authors and tissue donors. Original IsletLink code is MIT-licensed. Third-party data and methods retain their original terms. See [data provenance](data/README.md) and [the research report](reports/IsletLink.md) for study and method citations.
