@@ -1,0 +1,21 @@
+{
+  "raw_people": 89,
+  "raw_variants": 50971,
+  "qc_people": 89,
+  "qc_variants": 34348,
+  "dosages_compared": 3056972,
+  "missing_genotypes": 10237,
+  "dosage_disagreements": 0,
+  "maximum_a1_frequency_error": 0.0,
+  "maximum_missing_count_error": 0,
+  "import_seconds": 3.642606009000019,
+  "linear_test_seconds": 0.14770905799997536,
+  "fully_called_variants_tested": 27877,
+  "maximum_beta_error": 4.9996809439428747e-05,
+  "maximum_equivalent_t_p_error": 4.99981844840347e-05,
+  "spearman_cellink_lrt_vs_plink_t": 0.9999999897388626,
+  "max_pearson_allelic_p_error": 4.998057746530282e-05,
+  "lead_linear_snp": "rs7903146",
+  "lead_linear_beta": -0.38002805354218694,
+  "lead_linear_lrt_p": 1.0767608012821157e-11
+}

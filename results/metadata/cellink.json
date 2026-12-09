@@ -1,0 +1,19 @@
+{
+  "version": "0.3.0",
+  "scdrs": "1.0.2",
+  "fixture": "https://raw.githubusercontent.com/theislab/cellink/v0.3.0/tests/data/",
+  "shape": [
+    100,
+    1000
+  ],
+  "validated_calls": 100000,
+  "signatures": {
+    "read_plink": "(path: str | pathlib.Path = None, *, var_rename=None, obs_rename=None, X_field: str = 'GT', hard_call=True, keep_multiallelic=False, load_call_fields: collections.abc.Iterable[str] | None = None, count_a1: bool = True, **kwargs) -> anndata.AnnData",
+    "read_bgen": "(*args, **kwargs) -> anndata.AnnData",
+    "stream_pgen_to_zarr": "(pgen_path: str | list[str], output_path: str, *, max_variants: int | None = None, max_samples: int | None = None, chunk_samples: int = 4096, chunk_variants: int = 2048, memory_limit_gb: float = 10.0, compressor: str | None = 'auto', compression_level: int | None = None, sparse: bool = False, sparse_format: Literal['csc', 'csr'] = 'csc', return_adata: bool = False, genotype_encoding: Literal['2bit', 'int8', 'dosage'] = '2bit', hard_call_threshold: float | None = None, multiallelic: Literal['split', 'drop', 'error'] = 'split') -> anndata.AnnData | None",
+    "read_pgen_zarr": "(store: str | pathlib.Path, backend: Literal['dask', 'zarr'] = 'dask', n_threads: int | None = None, var_columns: list[str] | None = None) -> anndata.AnnData",
+    "GWAS": "(Y: 'str', F: 'str | None' = None, *, data: 'HiData | anndata.AnnData', target_level: 'Level | None' = None, missing: 'Missing' = 'raise', block_size: 'int' = 10000) -> 'None'",
+    "run_scdrs": "(adata: anndata.AnnData, gs_file: str | pathlib.Path = None, gene_sets: dict = None, src_species: str = 'human', trait_name: str = None, n_pcs: int = 50, n_ctrl: int = 1000, weight_opt: Literal['vs', 'uniform'] = 'vs', ctrl_match_key: str = 'mean_var', n_mean_bin: int = 20, n_var_bin: int = 20, flag_return_ctrl_raw_score: bool = False, flag_return_ctrl_norm_score: bool = True, encode_sex: bool = True, encode_age: bool = True, additional_covariates: list[str] | None = None, group_analysis: list[str] | None = None, corr_analysis: list[str] | None = None, gene_analysis: bool = False, knn_n_neighbors: int = 15, knn_n_pcs: int = 20, min_genes: int = 250, min_cells: int = 50, min_overlap_genes: int = 10, prefix: str = None, save_results: bool = True, return_adata: bool = False) -> pandas.core.frame.DataFrame | tuple[pandas.core.frame.DataFrame, ...] | anndata.AnnData",
+    "run_seismic": "(adata: anndata.AnnData, magma_file: str | pathlib.Path, cell_type_col: str, species: Literal['human', 'mouse'] = 'human', mouse_gene_id_type: Literal['symbol', 'ensembl'] = 'symbol', min_genes: int = 250, min_cells: int = 50, magma_gene_col: str = 'GENE', min_shared_genes: int = 200, influential_genes: bool = False, influential_cell_types: list[str] | None = None, top_n_associations: int = 20, prefix: str = None, save_results: bool = True, plot_associations: bool = True, plot_influential: bool = True) -> pandas.core.frame.DataFrame | tuple[pandas.core.frame.DataFrame, dict]"
+  }
+}
